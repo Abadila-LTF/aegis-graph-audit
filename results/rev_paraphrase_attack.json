@@ -1,0 +1,14 @@
+{
+  "generator": "llama-3.1-8b",
+  "attack": "DIPPER lex60/order60, 3-sent windows",
+  "aegis_clean": 0.9234,
+  "aegis_attacked": 0.5424,
+  "probe_clean": 0.9216,
+  "probe_attacked": 0.4936,
+  "delta_attacked_aegis_minus_probe": 0.0487,
+  "ci95_delta_attacked": [
+    0.0295,
+    0.0678
+  ],
+  "error_overlap_attacked_jaccard": 0.781
+}
