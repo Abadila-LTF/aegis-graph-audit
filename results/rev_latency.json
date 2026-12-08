@@ -1,0 +1,15 @@
+{
+  "n_docs": 100,
+  "device": "mps",
+  "aegis_ms_per_doc": {
+    "graph_construction": 73.8,
+    "gat_forward": 6.1,
+    "total": 79.9
+  },
+  "probe_ms_per_doc": {
+    "embed": 19.9,
+    "logistic": 0.002,
+    "total": 19.9
+  },
+  "peak_rss_gb_process": 0.78
+}

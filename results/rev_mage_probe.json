@@ -1,0 +1,17 @@
+{
+  "gpt-3.5-trubo": {
+    "tuned_C": 0.01,
+    "val_auroc": 0.9804,
+    "test_auroc": 0.9759
+  },
+  "text-davinci-003": {
+    "tuned_C": 0.01,
+    "val_auroc": 0.9554,
+    "test_auroc": 0.9625
+  },
+  "65B": {
+    "tuned_C": 0.01,
+    "val_auroc": 0.9424,
+    "test_auroc": 0.9304
+  }
+}

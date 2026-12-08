@@ -1,0 +1,30 @@
+{
+  "model": "gpt-4o",
+  "prompt": "rewrite-lf",
+  "n_test": 600,
+  "n_clusters": 300,
+  "n_boot": 10000,
+  "aggregation": "mean prob over seeds",
+  "intact_auroc": 0.9814,
+  "variants": {
+    "no_edge": {
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "auroc": 0.9793,
+      "delta_vs_intact": -0.0022,
+      "ci95": [
+        -0.0053,
+        0.0009
+      ],
+      "ci_covers_zero": true,
+      "delta_vs_tuned_probe": 0.0069,
+      "ci95_vs_tuned_probe": [
+        0.0001,
+        0.0139
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "model": "qwen-72b",
+  "prompt": "rewrite-lf",
+  "n_test": 600,
+  "n_test_human": 300,
+  "n_test_ai": 300,
+  "near_copies_excluded": 0,
+  "probe_tuned_C": 0.1,
+  "probe_youden_threshold_train": 0.49463966860088376,
+  "gate": {
+    "model": "qwen-72b",
+    "tol": 0.002,
+    "aegis": {
+      "42": {
+        "recomputed": 0.967456,
+        "reference": 0.9675,
+        "ok": true
+      },
+      "123": {
+        "recomputed": 0.969833,
+        "reference": 0.9698,
+        "ok": true
+      },
+      "2024": {
+        "recomputed": 0.967778,
+        "reference": 0.9678,
+        "ok": true
+      }
+    },
+    "probe": {
+      "recomputed": 0.970756,
+      "reference": 0.9708,
+      "ok": true,
+      "tuned_C": 0.1,
+      "recorded_C": 0.1,
+      "C_match": true,
+      "val_auroc": 0.957422
+    },
+    "passed": true
+  }
+}

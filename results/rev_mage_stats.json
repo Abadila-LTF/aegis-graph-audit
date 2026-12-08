@@ -1,0 +1,33 @@
+{
+  "note": "item-level paired bootstrap (MAGE has no source pairing)",
+  "n_boot": 10000,
+  "models": {
+    "gpt-3.5-trubo": {
+      "aegis_auroc": 0.9801,
+      "probe_auroc": 0.9759,
+      "delta": 0.0043,
+      "ci95": [
+        -0.0035,
+        0.0123
+      ]
+    },
+    "text-davinci-003": {
+      "aegis_auroc": 0.9693,
+      "probe_auroc": 0.9625,
+      "delta": 0.0069,
+      "ci95": [
+        -0.0021,
+        0.0157
+      ]
+    },
+    "65B": {
+      "aegis_auroc": 0.9385,
+      "probe_auroc": 0.9304,
+      "delta": 0.0081,
+      "ci95": [
+        -0.0033,
+        0.0193
+      ]
+    }
+  }
+}

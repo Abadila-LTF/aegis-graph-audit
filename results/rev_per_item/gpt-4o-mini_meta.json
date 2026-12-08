@@ -1,0 +1,41 @@
+{
+  "model": "gpt-4o-mini",
+  "prompt": "rewrite-lf",
+  "n_test": 600,
+  "n_test_human": 300,
+  "n_test_ai": 300,
+  "near_copies_excluded": 0,
+  "probe_tuned_C": 0.1,
+  "probe_youden_threshold_train": 0.572847511146122,
+  "gate": {
+    "model": "gpt-4o-mini",
+    "tol": 0.002,
+    "aegis": {
+      "42": {
+        "recomputed": 0.987211,
+        "reference": 0.9872,
+        "ok": true
+      },
+      "123": {
+        "recomputed": 0.987767,
+        "reference": 0.9878,
+        "ok": true
+      },
+      "2024": {
+        "recomputed": 0.987822,
+        "reference": 0.9878,
+        "ok": true
+      }
+    },
+    "probe": {
+      "recomputed": 0.984311,
+      "reference": 0.9843,
+      "ok": true,
+      "tuned_C": 0.1,
+      "recorded_C": 0.1,
+      "C_match": true,
+      "val_auroc": 0.976867
+    },
+    "passed": true
+  }
+}

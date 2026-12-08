@@ -1,0 +1,92 @@
+{
+  "gpt-3.5-trubo_seed42": {
+    "variant": "intact",
+    "seed": 42,
+    "best_epoch": 28,
+    "val_auroc": 0.9865,
+    "test_auroc": 0.9789,
+    "test_fpr95": 0.0933,
+    "test_f1": 0.9416,
+    "test_accuracy": 0.9417
+  },
+  "gpt-3.5-trubo_seed123": {
+    "variant": "intact",
+    "seed": 123,
+    "best_epoch": 30,
+    "val_auroc": 0.9838,
+    "test_auroc": 0.9798,
+    "test_fpr95": 0.0933,
+    "test_f1": 0.9316,
+    "test_accuracy": 0.9317
+  },
+  "gpt-3.5-trubo_seed2024": {
+    "variant": "intact",
+    "seed": 2024,
+    "best_epoch": 25,
+    "val_auroc": 0.9873,
+    "test_auroc": 0.9761,
+    "test_fpr95": 0.09,
+    "test_f1": 0.9113,
+    "test_accuracy": 0.9117
+  },
+  "text-davinci-003_seed42": {
+    "variant": "intact",
+    "seed": 42,
+    "best_epoch": 26,
+    "val_auroc": 0.9598,
+    "test_auroc": 0.9688,
+    "test_fpr95": 0.14,
+    "test_f1": 0.9033,
+    "test_accuracy": 0.9033
+  },
+  "text-davinci-003_seed123": {
+    "variant": "intact",
+    "seed": 123,
+    "best_epoch": 26,
+    "val_auroc": 0.9568,
+    "test_auroc": 0.9683,
+    "test_fpr95": 0.2,
+    "test_f1": 0.9033,
+    "test_accuracy": 0.9033
+  },
+  "text-davinci-003_seed2024": {
+    "variant": "intact",
+    "seed": 2024,
+    "best_epoch": 28,
+    "val_auroc": 0.9604,
+    "test_auroc": 0.9636,
+    "test_fpr95": 0.1733,
+    "test_f1": 0.89,
+    "test_accuracy": 0.89
+  },
+  "65B_seed42": {
+    "variant": "intact",
+    "seed": 42,
+    "best_epoch": 13,
+    "val_auroc": 0.9444,
+    "test_auroc": 0.9341,
+    "test_fpr95": 0.3667,
+    "test_f1": 0.8645,
+    "test_accuracy": 0.865
+  },
+  "65B_seed123": {
+    "variant": "intact",
+    "seed": 123,
+    "best_epoch": 15,
+    "val_auroc": 0.9468,
+    "test_auroc": 0.9387,
+    "test_fpr95": 0.36,
+    "test_f1": 0.8612,
+    "test_accuracy": 0.8617
+  },
+  "65B_seed2024": {
+    "variant": "intact",
+    "seed": 2024,
+    "best_epoch": 15,
+    "val_auroc": 0.9482,
+    "test_auroc": 0.9302,
+    "test_fpr95": 0.4,
+    "test_f1": 0.8516,
+    "test_accuracy": 0.8517
+  }
+}

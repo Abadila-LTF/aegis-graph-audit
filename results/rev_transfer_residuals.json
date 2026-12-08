@@ -1,0 +1,43 @@
+{
+  "models": [
+    "claude-sonnet",
+    "deepseek-r1",
+    "gemini-flash",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "llama-3.1-8b",
+    "llama-3.3-70b",
+    "llama-3.3-70b-instruct",
+    "mistral-large",
+    "qwen-72b"
+  ],
+  "raw_all": {
+    "pearson": 0.993,
+    "pearson_p": 8.940330018202792e-93,
+    "spearman": 0.9873,
+    "spearman_p": 4.1953572929144e-80,
+    "n_cells": 100
+  },
+  "raw_offdiag": {
+    "pearson": 0.9926,
+    "pearson_p": 2.236882693993985e-82,
+    "spearman": 0.9858,
+    "spearman_p": 4.760067586555446e-70,
+    "n_cells": 90
+  },
+  "double_centered_all": {
+    "pearson": 0.9935,
+    "pearson_p": 1.929079199959151e-94,
+    "spearman": 0.9901,
+    "spearman_p": 1.8425129699891708e-85,
+    "n_cells": 100
+  },
+  "double_centered_offdiag": {
+    "pearson": 0.9935,
+    "pearson_p": 1.056373661745592e-84,
+    "spearman": 0.9877,
+    "spearman_p": 9.17650336652615e-73,
+    "n_cells": 90
+  },
+  "note": "double-centering removes row (training generator) and column (target generator) main effects; the residual correlation tests whether the two detectors share the same interaction structure, not just the same marginal difficulty profile"
+}

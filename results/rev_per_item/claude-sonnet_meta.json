@@ -1,0 +1,41 @@
+{
+  "model": "claude-sonnet",
+  "prompt": "rewrite-lf",
+  "n_test": 600,
+  "n_test_human": 300,
+  "n_test_ai": 300,
+  "near_copies_excluded": 0,
+  "probe_tuned_C": 1.0,
+  "probe_youden_threshold_train": 0.9251627639709348,
+  "gate": {
+    "model": "claude-sonnet",
+    "tol": 0.002,
+    "aegis": {
+      "42": {
+        "recomputed": 0.999233,
+        "reference": 0.9992,
+        "ok": true
+      },
+      "123": {
+        "recomputed": 0.999222,
+        "reference": 0.9992,
+        "ok": true
+      },
+      "2024": {
+        "recomputed": 0.998822,
+        "reference": 0.9988,
+        "ok": true
+      }
+    },
+    "probe": {
+      "recomputed": 0.998667,
+      "reference": 0.9987,
+      "ok": true,
+      "tuned_C": 1.0,
+      "recorded_C": 1.0,
+      "C_match": true,
+      "val_auroc": 0.998322
+    },
+    "passed": true
+  }
+}

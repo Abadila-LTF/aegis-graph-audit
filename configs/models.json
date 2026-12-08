@@ -1,0 +1,76 @@
+{
+  "models": [
+    {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "short_name": "llama-3.1-8b",
+      "family": "llama",
+      "params": "8B",
+      "note": "Original AEGIS model — baseline/validation"
+    },
+    {
+      "id": "meta-llama/llama-3.3-70b-instruct",
+      "short_name": "llama-3.3-70b-instruct",
+      "family": "llama",
+      "params": "70B",
+      "note": "Same family, bigger — capability scaling instructions"
+    },
+    {
+      "id": "meta-llama/llama-3.3-70b-instruct",
+      "short_name": "llama-3.3-70b",
+      "family": "llama",
+      "params": "70B",
+      "note": "Same family, bigger — capability scaling"
+    },
+    {
+      "id": "openai/gpt-4o",
+      "short_name": "gpt-4o",
+      "family": "openai",
+      "params": "unknown",
+      "note": "Frontier closed-source"
+    },
+    {
+      "id": "openai/gpt-4o-mini",
+      "short_name": "gpt-4o-mini",
+      "family": "openai",
+      "params": "unknown",
+      "note": "Smaller GPT — within-family scaling"
+    },
+    {
+      "id": "anthropic/claude-sonnet-4",
+      "short_name": "claude-sonnet",
+      "family": "anthropic",
+      "params": "unknown",
+      "note": "Frontier, different architecture"
+    },
+    {
+      "id": "google/gemini-2.5-flash",
+      "short_name": "gemini-flash",
+      "family": "google",
+      "params": "unknown",
+      "note": "Google frontier"
+    },
+    {
+      "id": "mistralai/mistral-large-2512",
+      "short_name": "mistral-large",
+      "family": "mistral",
+      "params": "unknown",
+      "note": "European frontier"
+    },
+    {
+      "id": "qwen/qwen-2.5-72b-instruct",
+      "short_name": "qwen-72b",
+      "family": "qwen",
+      "params": "72B",
+      "note": "Chinese frontier"
+    },
+    {
+      "id": "deepseek/deepseek-r1",
+      "short_name": "deepseek-r1",
+      "family": "deepseek",
+      "params": "671B",
+      "note": "Reasoning-class model — explicit chain-of-thought"
+    }
+  ],
+  "prompt_template": "Please rewrite the following text, keeping it approximately the same length. Do not include any explanations or additional text; only provide the rewritten text.\n\nText:\n{text}\n\nRewritten Text:",
+  "note": "Prompt matches original AEGIS llm_rewrite.py exactly"
+}

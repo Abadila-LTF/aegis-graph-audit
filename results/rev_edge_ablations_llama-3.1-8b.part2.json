@@ -1,0 +1,27 @@
+{
+  "model": "llama-3.1-8b",
+  "prompt": "rewrite-lf",
+  "note": "single-variable edge ablations; identical training protocol, splits, exclusions, cached node features",
+  "results": [
+    {
+      "variant": "random_rewire",
+      "seed": 123,
+      "best_epoch": 30,
+      "val_auroc": 0.9349,
+      "test_auroc": 0.9304,
+      "test_fpr95": 0.31,
+      "test_f1": 0.8518,
+      "test_accuracy": 0.8523
+    },
+    {
+      "variant": "random_rewire",
+      "seed": 2024,
+      "best_epoch": 30,
+      "val_auroc": 0.9344,
+      "test_auroc": 0.9337,
+      "test_fpr95": 0.34,
+      "test_f1": 0.8464,
+      "test_accuracy": 0.8472
+    }
+  ]
+}

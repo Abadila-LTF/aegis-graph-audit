@@ -1,0 +1,41 @@
+{
+  "model": "mistral-large",
+  "prompt": "rewrite-lf",
+  "n_test": 600,
+  "n_test_human": 300,
+  "n_test_ai": 300,
+  "near_copies_excluded": 0,
+  "probe_tuned_C": 100.0,
+  "probe_youden_threshold_train": 0.9567472034493758,
+  "gate": {
+    "model": "mistral-large",
+    "tol": 0.002,
+    "aegis": {
+      "42": {
+        "recomputed": 0.995589,
+        "reference": 0.9956,
+        "ok": true
+      },
+      "123": {
+        "recomputed": 0.994622,
+        "reference": 0.9946,
+        "ok": true
+      },
+      "2024": {
+        "recomputed": 0.996089,
+        "reference": 0.9961,
+        "ok": true
+      }
+    },
+    "probe": {
+      "recomputed": 0.990544,
+      "reference": 0.9905,
+      "ok": true,
+      "tuned_C": 100.0,
+      "recorded_C": 100.0,
+      "C_match": true,
+      "val_auroc": 0.996422
+    },
+    "passed": true
+  }
+}

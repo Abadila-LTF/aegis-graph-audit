@@ -1,0 +1,43 @@
+{
+  "generator": "llama-3.1-8b",
+  "embedder": "microsoft/deberta-v3-base",
+  "aegis": [
+    {
+      "variant": "intact",
+      "seed": 42,
+      "best_epoch": 29,
+      "val_auroc": 0.963,
+      "test_auroc": 0.9686,
+      "test_fpr95": 0.1367,
+      "test_f1": 0.9013,
+      "test_accuracy": 0.9015
+    },
+    {
+      "variant": "intact",
+      "seed": 123,
+      "best_epoch": 30,
+      "val_auroc": 0.9567,
+      "test_auroc": 0.9625,
+      "test_fpr95": 0.1667,
+      "test_f1": 0.8964,
+      "test_accuracy": 0.8964
+    },
+    {
+      "variant": "intact",
+      "seed": 2024,
+      "best_epoch": 29,
+      "val_auroc": 0.9578,
+      "test_auroc": 0.9587,
+      "test_fpr95": 0.21,
+      "test_f1": 0.8843,
+      "test_accuracy": 0.8846
+    }
+  ],
+  "aegis_ensemble_auroc": 0.9661,
+  "probe": {
+    "tuned_C": 0.01,
+    "val_auroc": 0.9572,
+    "test_auroc": 0.9607
+  },
+  "delta_ensemble_vs_probe": 0.0054
+}

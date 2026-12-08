@@ -1,0 +1,41 @@
+{
+  "model": "llama-3.3-70b-instruct",
+  "prompt": "rewrite-lf",
+  "n_test": 600,
+  "n_test_human": 300,
+  "n_test_ai": 300,
+  "near_copies_excluded": 0,
+  "probe_tuned_C": 0.1,
+  "probe_youden_threshold_train": 0.4631039837573275,
+  "gate": {
+    "model": "llama-3.3-70b-instruct",
+    "tol": 0.002,
+    "aegis": {
+      "42": {
+        "recomputed": 0.986256,
+        "reference": 0.9863,
+        "ok": true
+      },
+      "123": {
+        "recomputed": 0.984433,
+        "reference": 0.9844,
+        "ok": true
+      },
+      "2024": {
+        "recomputed": 0.9861,
+        "reference": 0.9861,
+        "ok": true
+      }
+    },
+    "probe": {
+      "recomputed": 0.978989,
+      "reference": 0.979,
+      "ok": true,
+      "tuned_C": 0.1,
+      "recorded_C": 0.1,
+      "C_match": true,
+      "val_auroc": 0.984556
+    },
+    "passed": true
+  }
+}

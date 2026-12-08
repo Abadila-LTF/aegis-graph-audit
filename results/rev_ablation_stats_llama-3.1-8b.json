@@ -1,0 +1,105 @@
+{
+  "model": "llama-3.1-8b",
+  "prompt": "rewrite-lf",
+  "n_test": 589,
+  "n_clusters": 300,
+  "n_boot": 10000,
+  "aggregation": "mean prob over seeds",
+  "intact_auroc": 0.93,
+  "variants": {
+    "no_edge": {
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "auroc": 0.9325,
+      "delta_vs_intact": 0.0025,
+      "ci95": [
+        -0.0019,
+        0.0069
+      ],
+      "ci_covers_zero": true,
+      "delta_vs_tuned_probe": 0.0109,
+      "ci95_vs_tuned_probe": [
+        -0.0006,
+        0.0219
+      ]
+    },
+    "random_rewire": {
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "auroc": 0.9313,
+      "delta_vs_intact": 0.0014,
+      "ci95": [
+        -0.0024,
+        0.0053
+      ],
+      "ci_covers_zero": true,
+      "delta_vs_tuned_probe": 0.0097,
+      "ci95_vs_tuned_probe": [
+        -0.0019,
+        0.0212
+      ]
+    },
+    "dep_only": {
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "auroc": 0.9294,
+      "delta_vs_intact": -0.0006,
+      "ci95": [
+        -0.005,
+        0.0039
+      ],
+      "ci_covers_zero": true,
+      "delta_vs_tuned_probe": 0.0078,
+      "ci95_vs_tuned_probe": [
+        -0.0041,
+        0.0193
+      ]
+    },
+    "no_aux": {
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "auroc": 0.9423,
+      "delta_vs_intact": 0.0123,
+      "ci95": [
+        0.0034,
+        0.0211
+      ],
+      "ci_covers_zero": false,
+      "delta_vs_tuned_probe": 0.0206,
+      "ci95_vs_tuned_probe": [
+        0.0061,
+        0.0348
+      ]
+    },
+    "no_aux_excl_seed2024": {
+      "seeds": [
+        42,
+        123
+      ],
+      "auroc": 0.942,
+      "delta_vs_intact": 0.0121,
+      "ci95": [
+        0.0034,
+        0.0211
+      ],
+      "ci_covers_zero": false,
+      "delta_vs_tuned_probe": 0.0204,
+      "ci95_vs_tuned_probe": [
+        0.0062,
+        0.0346
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "model": "claude-sonnet",
+  "prompt": "rewrite-lf",
+  "n_test": 600,
+  "n_clusters": 300,
+  "n_boot": 10000,
+  "aggregation": "mean prob over seeds",
+  "intact_auroc": 0.9985,
+  "variants": {
+    "no_edge": {
+      "seeds": [
+        42,
+        123,
+        2024
+      ],
+      "auroc": 0.9992,
+      "delta_vs_intact": 0.0007,
+      "ci95": [
+        -0.0,
+        0.0018
+      ],
+      "ci_covers_zero": true,
+      "delta_vs_tuned_probe": 0.0005,
+      "ci95_vs_tuned_probe": [
+        -0.0006,
+        0.0017
+      ]
+    }
+  }
+}

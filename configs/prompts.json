@@ -1,0 +1,68 @@
+{
+  "prompts": [
+    {
+      "id": "rewrite",
+      "short_name": "rewrite",
+      "type": "constrained",
+      "template": "Please rewrite the following text, keeping it approximately the same length. Do not include any explanations or additional text; only provide the rewritten text.\n\nText:\n{text}\n\nRewritten Text:",
+      "note": "Original AEGIS prompt — baseline. LLM is anchored to source text."
+    },
+    {
+      "id": "paraphrase",
+      "short_name": "paraphrase",
+      "type": "constrained",
+      "template": "Paraphrase the following text while preserving its meaning. Do not include any explanations or additional text; only provide the paraphrased version.\n\nText:\n{text}\n\nParaphrased Text:",
+      "note": "Different instruction, same task type. Tests if prompt wording matters."
+    },
+    {
+      "id": "summarize",
+      "short_name": "summarize",
+      "type": "constrained",
+      "template": "Summarize the following text concisely. Do not include any explanations or additional text; only provide the summary.\n\nText:\n{text}\n\nSummary:",
+      "note": "Compression task — shorter output, different graph density."
+    },
+    {
+      "id": "generate",
+      "short_name": "generate",
+      "type": "free",
+      "template": "Write a scientific abstract about the following topic. The abstract should be approximately 200-300 words. Do not include any explanations or additional text; only provide the abstract.\n\nTopic: {topic}\n\nAbstract:",
+      "needs_topic_extraction": true,
+      "note": "Free generation — no source anchor. Closest to real-world misuse."
+    },
+    {
+      "id": "generate-lf",
+      "short_name": "generate-lf",
+      "type": "free",
+      "needs_topic_extraction": true,
+      "needs_word_count": true,
+      "template": "Write a scientific abstract about the following topic in approximately {n_words} words. Do not include any explanations or additional text; only provide the abstract.\n\nTopic: {topic}\n\nAbstract:",
+      "note": "E2: Length-forced free generation — controls length confound while removing source anchor. Matches rewrite-lf word count per abstract."
+    },
+    {
+      "id": "rewrite-lf",
+      "short_name": "rewrite-lf",
+      "type": "constrained",
+      "needs_word_count": true,
+      "template": "Please rewrite the following text in approximately {n_words} words. Do not include any explanations or additional text; only provide the rewritten text.\n\nText:\n{text}\n\nRewritten Text:",
+      "note": "Length-forced rewrite — tells the model the exact target word count. Controls for the length confound found in the natural rewrite condition."
+    },
+    {
+      "id": "rewrite-lf-range",
+      "short_name": "rewrite-lf-range",
+      "type": "constrained",
+      "needs_word_count": true,
+      "needs_word_range": true,
+      "template": "Rewrite the following text. Your rewritten text must be between {low} and {high} words. Do not include any explanations or additional text; only provide the rewritten text.\n\nText:\n{text}\n\nRewritten Text:",
+      "note": "Fallback length-forced rewrite with explicit range (0.9N-1.1N). For models that undershoot the approximate N phrasing."
+    },
+    {
+      "id": "simplify",
+      "short_name": "simplify",
+      "type": "constrained",
+      "template": "Rewrite the following scientific text so that a general audience can understand it. Keep approximately the same length. Do not include any explanations or additional text; only provide the simplified version.\n\nText:\n{text}\n\nSimplified Text:",
+      "note": "Style shift — academic → accessible. Changes vocabulary and structure."
+    }
+  ],
+  "topic_extraction_prompt": "Extract the main research topic from this scientific abstract in one sentence (max 20 words). Only output the topic, nothing else.\n\nAbstract:\n{text}\n\nTopic:",
+  "note": "For 'generate' prompt, we first extract the topic from the human abstract, then ask the LLM to write a new abstract about that topic from scratch. This simulates real-world usage where someone gives a topic and asks the LLM to write."
+}

@@ -1,0 +1,67 @@
+{
+  "model": "gpt-4o",
+  "prompt": "rewrite-lf",
+  "note": "single-variable edge ablations; identical training protocol, splits, exclusions, cached node features",
+  "results": [
+    {
+      "variant": "intact",
+      "seed": 42,
+      "best_epoch": 29,
+      "val_auroc": 0.9763,
+      "test_auroc": 0.9805,
+      "test_fpr95": 0.0533,
+      "test_f1": 0.9483,
+      "test_accuracy": 0.9483
+    },
+    {
+      "variant": "intact",
+      "seed": 123,
+      "best_epoch": 30,
+      "val_auroc": 0.9792,
+      "test_auroc": 0.9816,
+      "test_fpr95": 0.0567,
+      "test_f1": 0.9433,
+      "test_accuracy": 0.9433
+    },
+    {
+      "variant": "intact",
+      "seed": 2024,
+      "best_epoch": 29,
+      "val_auroc": 0.9768,
+      "test_auroc": 0.9807,
+      "test_fpr95": 0.0567,
+      "test_f1": 0.9264,
+      "test_accuracy": 0.9267
+    },
+    {
+      "variant": "no_edge",
+      "seed": 42,
+      "best_epoch": 29,
+      "val_auroc": 0.9773,
+      "test_auroc": 0.9794,
+      "test_fpr95": 0.0667,
+      "test_f1": 0.9043,
+      "test_accuracy": 0.905
+    },
+    {
+      "variant": "no_edge",
+      "seed": 123,
+      "best_epoch": 30,
+      "val_auroc": 0.9784,
+      "test_auroc": 0.9804,
+      "test_fpr95": 0.06,
+      "test_f1": 0.9332,
+      "test_accuracy": 0.9333
+    },
+    {
+      "variant": "no_edge",
+      "seed": 2024,
+      "best_epoch": 29,
+      "val_auroc": 0.975,
+      "test_auroc": 0.9774,
+      "test_fpr95": 0.0667,
+      "test_f1": 0.9367,
+      "test_accuracy": 0.9367
+    }
+  ]
+}

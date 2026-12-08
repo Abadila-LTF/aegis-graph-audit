@@ -1,0 +1,41 @@
+{
+  "binoculars_falcon7b_pair": {
+    "rewrite": {
+      "claude-sonnet": {
+        "val_auroc_calibrated": 0.8958,
+        "flipped": false,
+        "test_auroc": 0.9583,
+        "tpr_at_5fpr": 0.9167,
+        "tpr_at_1fpr": 0.9167,
+        "n_test": 24
+      }
+    },
+    "natural_vs_forced_delta_test_auroc": {}
+  },
+  "fastdetectgpt_neo2.7": {
+    "rewrite": {
+      "claude-sonnet": {
+        "val_auroc_calibrated": 0.9236,
+        "flipped": true,
+        "test_auroc": 0.9722,
+        "tpr_at_5fpr": 0.75,
+        "tpr_at_1fpr": 0.75,
+        "n_test": 24
+      }
+    },
+    "natural_vs_forced_delta_test_auroc": {}
+  },
+  "fastdetectgpt_gptj_neo2.7": {
+    "rewrite": {
+      "claude-sonnet": {
+        "val_auroc_calibrated": 0.9028,
+        "flipped": true,
+        "test_auroc": 0.9444,
+        "tpr_at_5fpr": 0.4167,
+        "tpr_at_1fpr": 0.4167,
+        "n_test": 24
+      }
+    },
+    "natural_vs_forced_delta_test_auroc": {}
+  }
+}

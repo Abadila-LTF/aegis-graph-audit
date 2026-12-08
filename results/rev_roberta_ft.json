@@ -1,0 +1,312 @@
+{
+  "claude-sonnet": {
+    "generator": "claude-sonnet",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 1.0,
+        "best_epoch": 4,
+        "test_auroc": 0.9996
+      },
+      "2e-05": {
+        "val_auroc": 1.0,
+        "best_epoch": 4,
+        "test_auroc": 0.9998
+      },
+      "5e-05": {
+        "val_auroc": 0.9998,
+        "best_epoch": 4,
+        "test_auroc": 0.9997
+      }
+    },
+    "chosen_lr": 2e-05,
+    "seed_aurocs": [
+      0.9998,
+      0.9997,
+      0.9993
+    ],
+    "test_auroc_mean": 0.9996,
+    "test_auroc_std": 0.0002,
+    "ensemble_auroc": 0.9997,
+    "ensemble_accuracy": 0.9933,
+    "ensemble_f1": 0.9933
+  },
+  "deepseek-r1": {
+    "generator": "deepseek-r1",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.9992,
+        "best_epoch": 3,
+        "test_auroc": 0.9992
+      },
+      "2e-05": {
+        "val_auroc": 0.9986,
+        "best_epoch": 3,
+        "test_auroc": 0.9993
+      },
+      "5e-05": {
+        "val_auroc": 0.9981,
+        "best_epoch": 1,
+        "test_auroc": 0.9991
+      }
+    },
+    "chosen_lr": 1e-05,
+    "seed_aurocs": [
+      0.9992,
+      0.9988,
+      0.9992
+    ],
+    "test_auroc_mean": 0.9991,
+    "test_auroc_std": 0.0002,
+    "ensemble_auroc": 0.9991,
+    "ensemble_accuracy": 0.9783,
+    "ensemble_f1": 0.978
+  },
+  "gemini-flash": {
+    "generator": "gemini-flash",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.998,
+        "best_epoch": 1,
+        "test_auroc": 0.999
+      },
+      "2e-05": {
+        "val_auroc": 0.9965,
+        "best_epoch": 1,
+        "test_auroc": 0.9984
+      },
+      "5e-05": {
+        "val_auroc": 0.9961,
+        "best_epoch": 3,
+        "test_auroc": 0.9988
+      }
+    },
+    "chosen_lr": 1e-05,
+    "seed_aurocs": [
+      0.999,
+      0.9973,
+      0.9992
+    ],
+    "test_auroc_mean": 0.9985,
+    "test_auroc_std": 0.0009,
+    "ensemble_auroc": 0.9987,
+    "ensemble_accuracy": 0.9833,
+    "ensemble_f1": 0.9836
+  },
+  "gpt-4o": {
+    "generator": "gpt-4o",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.9922,
+        "best_epoch": 2,
+        "test_auroc": 0.9905
+      },
+      "2e-05": {
+        "val_auroc": 0.9935,
+        "best_epoch": 3,
+        "test_auroc": 0.9944
+      },
+      "5e-05": {
+        "val_auroc": 0.9873,
+        "best_epoch": 4,
+        "test_auroc": 0.9855
+      }
+    },
+    "chosen_lr": 2e-05,
+    "seed_aurocs": [
+      0.9944,
+      0.9921,
+      0.9849
+    ],
+    "test_auroc_mean": 0.9905,
+    "test_auroc_std": 0.004,
+    "ensemble_auroc": 0.9945,
+    "ensemble_accuracy": 0.9633,
+    "ensemble_f1": 0.9644
+  },
+  "gpt-4o-mini": {
+    "generator": "gpt-4o-mini",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.9967,
+        "best_epoch": 3,
+        "test_auroc": 0.9967
+      },
+      "2e-05": {
+        "val_auroc": 0.9944,
+        "best_epoch": 3,
+        "test_auroc": 0.996
+      },
+      "5e-05": {
+        "val_auroc": 0.9943,
+        "best_epoch": 3,
+        "test_auroc": 0.9946
+      }
+    },
+    "chosen_lr": 1e-05,
+    "seed_aurocs": [
+      0.9967,
+      0.9968,
+      0.9963
+    ],
+    "test_auroc_mean": 0.9966,
+    "test_auroc_std": 0.0002,
+    "ensemble_auroc": 0.9967,
+    "ensemble_accuracy": 0.965,
+    "ensemble_f1": 0.966
+  },
+  "llama-3.1-8b": {
+    "generator": "llama-3.1-8b",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.9777,
+        "best_epoch": 3,
+        "test_auroc": 0.9708
+      },
+      "2e-05": {
+        "val_auroc": 0.9696,
+        "best_epoch": 3,
+        "test_auroc": 0.9704
+      },
+      "5e-05": {
+        "val_auroc": 0.6795,
+        "best_epoch": 3,
+        "test_auroc": 0.6453
+      }
+    },
+    "chosen_lr": 1e-05,
+    "seed_aurocs": [
+      0.9708,
+      0.9648,
+      0.9714
+    ],
+    "test_auroc_mean": 0.969,
+    "test_auroc_std": 0.003,
+    "ensemble_auroc": 0.9715,
+    "ensemble_accuracy": 0.9083,
+    "ensemble_f1": 0.9118
+  },
+  "llama-3.3-70b": {
+    "generator": "llama-3.3-70b",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.9977,
+        "best_epoch": 3,
+        "test_auroc": 0.9933
+      },
+      "2e-05": {
+        "val_auroc": 0.9977,
+        "best_epoch": 3,
+        "test_auroc": 0.9978
+      },
+      "5e-05": {
+        "val_auroc": 0.9928,
+        "best_epoch": 3,
+        "test_auroc": 0.9937
+      }
+    },
+    "chosen_lr": 2e-05,
+    "seed_aurocs": [
+      0.9978,
+      0.9978,
+      0.9978
+    ],
+    "test_auroc_mean": 0.9978,
+    "test_auroc_std": 0.0,
+    "ensemble_auroc": 0.9982,
+    "ensemble_accuracy": 0.9767,
+    "ensemble_f1": 0.9771
+  },
+  "llama-3.3-70b-instruct": {
+    "generator": "llama-3.3-70b-instruct",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.9979,
+        "best_epoch": 3,
+        "test_auroc": 0.9972
+      },
+      "2e-05": {
+        "val_auroc": 0.9964,
+        "best_epoch": 2,
+        "test_auroc": 0.9969
+      },
+      "5e-05": {
+        "val_auroc": 0.992,
+        "best_epoch": 3,
+        "test_auroc": 0.9946
+      }
+    },
+    "chosen_lr": 1e-05,
+    "seed_aurocs": [
+      0.9972,
+      0.9947,
+      0.9976
+    ],
+    "test_auroc_mean": 0.9965,
+    "test_auroc_std": 0.0013,
+    "ensemble_auroc": 0.997,
+    "ensemble_accuracy": 0.9733,
+    "ensemble_f1": 0.9739
+  },
+  "mistral-large": {
+    "generator": "mistral-large",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.9996,
+        "best_epoch": 2,
+        "test_auroc": 0.9994
+      },
+      "2e-05": {
+        "val_auroc": 0.9998,
+        "best_epoch": 4,
+        "test_auroc": 0.9996
+      },
+      "5e-05": {
+        "val_auroc": 0.9997,
+        "best_epoch": 4,
+        "test_auroc": 0.9994
+      }
+    },
+    "chosen_lr": 2e-05,
+    "seed_aurocs": [
+      0.9996,
+      0.9994,
+      0.9992
+    ],
+    "test_auroc_mean": 0.9994,
+    "test_auroc_std": 0.0002,
+    "ensemble_auroc": 0.9993,
+    "ensemble_accuracy": 0.975,
+    "ensemble_f1": 0.9756
+  },
+  "qwen-72b": {
+    "generator": "qwen-72b",
+    "grid": {
+      "1e-05": {
+        "val_auroc": 0.9938,
+        "best_epoch": 3,
+        "test_auroc": 0.99
+      },
+      "2e-05": {
+        "val_auroc": 0.9882,
+        "best_epoch": 2,
+        "test_auroc": 0.9878
+      },
+      "5e-05": {
+        "val_auroc": 0.9849,
+        "best_epoch": 4,
+        "test_auroc": 0.9792
+      }
+    },
+    "chosen_lr": 1e-05,
+    "seed_aurocs": [
+      0.99,
+      0.9845,
+      0.9858
+    ],
+    "test_auroc_mean": 0.9868,
+    "test_auroc_std": 0.0023,
+    "ensemble_auroc": 0.9882,
+    "ensemble_accuracy": 0.96,
+    "ensemble_f1": 0.9614
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "models": [
+    "claude-sonnet",
+    "deepseek-r1",
+    "gemini-flash",
+    "gpt-4o",
+    "gpt-4o-mini",
+    "llama-3.1-8b",
+    "llama-3.3-70b",
+    "llama-3.3-70b-instruct",
+    "mistral-large",
+    "qwen-72b"
+  ],
+  "families": [
+    "anthropic",
+    "deepseek",
+    "google",
+    "llama",
+    "mistral",
+    "openai",
+    "qwen"
+  ],
+  "rows_train_cols_test": true,
+  "per_family": {
+    "anthropic": {
+      "n_train_gens": 9,
+      "n_test_gens": 1,
+      "aegis_lofo_auroc": 0.9879,
+      "probe_lofo_auroc": 0.9885,
+      "delta": -0.0006
+    },
+    "deepseek": {
+      "n_train_gens": 9,
+      "n_test_gens": 1,
+      "aegis_lofo_auroc": 0.9438,
+      "probe_lofo_auroc": 0.9401,
+      "delta": 0.0038
+    },
+    "google": {
+      "n_train_gens": 9,
+      "n_test_gens": 1,
+      "aegis_lofo_auroc": 0.9744,
+      "probe_lofo_auroc": 0.973,
+      "delta": 0.0015
+    },
+    "llama": {
+      "n_train_gens": 7,
+      "n_test_gens": 3,
+      "aegis_lofo_auroc": 0.8721,
+      "probe_lofo_auroc": 0.8796,
+      "delta": -0.0075
+    },
+    "mistral": {
+      "n_train_gens": 9,
+      "n_test_gens": 1,
+      "aegis_lofo_auroc": 0.9763,
+      "probe_lofo_auroc": 0.9754,
+      "delta": 0.0009
+    },
+    "openai": {
+      "n_train_gens": 8,
+      "n_test_gens": 2,
+      "aegis_lofo_auroc": 0.9504,
+      "probe_lofo_auroc": 0.9473,
+      "delta": 0.003
+    },
+    "qwen": {
+      "n_train_gens": 9,
+      "n_test_gens": 1,
+      "aegis_lofo_auroc": 0.9363,
+      "probe_lofo_auroc": 0.9368,
+      "delta": -0.0004
+    }
+  }
+}

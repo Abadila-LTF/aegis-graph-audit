@@ -1,0 +1,41 @@
+{
+  "model": "deepseek-r1",
+  "prompt": "rewrite-lf",
+  "n_test": 600,
+  "n_test_human": 300,
+  "n_test_ai": 300,
+  "near_copies_excluded": 0,
+  "probe_tuned_C": 0.1,
+  "probe_youden_threshold_train": 0.6572989957689918,
+  "gate": {
+    "model": "deepseek-r1",
+    "tol": 0.002,
+    "aegis": {
+      "42": {
+        "recomputed": 0.9951,
+        "reference": 0.9951,
+        "ok": true
+      },
+      "123": {
+        "recomputed": 0.995233,
+        "reference": 0.9952,
+        "ok": true
+      },
+      "2024": {
+        "recomputed": 0.995944,
+        "reference": 0.9959,
+        "ok": true
+      }
+    },
+    "probe": {
+      "recomputed": 0.992778,
+      "reference": 0.9928,
+      "ok": true,
+      "tuned_C": 0.1,
+      "recorded_C": 0.1,
+      "C_match": true,
+      "val_auroc": 0.992633
+    },
+    "passed": true
+  }
+}

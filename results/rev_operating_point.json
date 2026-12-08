@@ -1,0 +1,186 @@
+{
+  "threshold_rule": "max F1 on validation",
+  "aggregation": "seed-mean prob",
+  "models": {
+    "claude-sonnet": {
+      "aegis": {
+        "threshold": 0.4655,
+        "auroc": 0.9991,
+        "accuracy": 0.99,
+        "precision": 0.9836,
+        "recall": 0.9967,
+        "f1": 0.9901
+      },
+      "probe": {
+        "threshold": 0.4316,
+        "auroc": 0.9987,
+        "accuracy": 0.985,
+        "precision": 0.977,
+        "recall": 0.9933,
+        "f1": 0.9851
+      }
+    },
+    "deepseek-r1": {
+      "aegis": {
+        "threshold": 0.2907,
+        "auroc": 0.9956,
+        "accuracy": 0.9683,
+        "precision": 0.9699,
+        "recall": 0.9667,
+        "f1": 0.9683
+      },
+      "probe": {
+        "threshold": 0.4623,
+        "auroc": 0.9928,
+        "accuracy": 0.9633,
+        "precision": 0.9572,
+        "recall": 0.97,
+        "f1": 0.9636
+      }
+    },
+    "gemini-flash": {
+      "aegis": {
+        "threshold": 0.5596,
+        "auroc": 0.9939,
+        "accuracy": 0.9683,
+        "precision": 0.9699,
+        "recall": 0.9667,
+        "f1": 0.9683
+      },
+      "probe": {
+        "threshold": 0.2464,
+        "auroc": 0.9926,
+        "accuracy": 0.9617,
+        "precision": 0.9397,
+        "recall": 0.9867,
+        "f1": 0.9626
+      }
+    },
+    "gpt-4o": {
+      "aegis": {
+        "threshold": 0.4121,
+        "auroc": 0.9763,
+        "accuracy": 0.9217,
+        "precision": 0.8732,
+        "recall": 0.9867,
+        "f1": 0.9264
+      },
+      "probe": {
+        "threshold": 0.3114,
+        "auroc": 0.9723,
+        "accuracy": 0.9183,
+        "precision": 0.8815,
+        "recall": 0.9667,
+        "f1": 0.9221
+      }
+    },
+    "gpt-4o-mini": {
+      "aegis": {
+        "threshold": 0.3837,
+        "auroc": 0.9881,
+        "accuracy": 0.9467,
+        "precision": 0.9161,
+        "recall": 0.9833,
+        "f1": 0.9486
+      },
+      "probe": {
+        "threshold": 0.3023,
+        "auroc": 0.9843,
+        "accuracy": 0.94,
+        "precision": 0.9125,
+        "recall": 0.9733,
+        "f1": 0.9419
+      }
+    },
+    "llama-3.1-8b": {
+      "aegis": {
+        "threshold": 0.4937,
+        "auroc": 0.9234,
+        "accuracy": 0.8506,
+        "precision": 0.8454,
+        "recall": 0.8512,
+        "f1": 0.8483
+      },
+      "probe": {
+        "threshold": 0.5176,
+        "auroc": 0.9216,
+        "accuracy": 0.8404,
+        "precision": 0.8374,
+        "recall": 0.8374,
+        "f1": 0.8374
+      }
+    },
+    "llama-3.3-70b": {
+      "aegis": {
+        "threshold": 0.3476,
+        "auroc": 0.9856,
+        "accuracy": 0.955,
+        "precision": 0.9306,
+        "recall": 0.9833,
+        "f1": 0.9562
+      },
+      "probe": {
+        "threshold": 0.4075,
+        "auroc": 0.9812,
+        "accuracy": 0.9417,
+        "precision": 0.9402,
+        "recall": 0.9433,
+        "f1": 0.9418
+      }
+    },
+    "llama-3.3-70b-instruct": {
+      "aegis": {
+        "threshold": 0.3702,
+        "auroc": 0.9861,
+        "accuracy": 0.9467,
+        "precision": 0.9268,
+        "recall": 0.97,
+        "f1": 0.9479
+      },
+      "probe": {
+        "threshold": 0.4477,
+        "auroc": 0.979,
+        "accuracy": 0.9383,
+        "precision": 0.934,
+        "recall": 0.9433,
+        "f1": 0.9386
+      }
+    },
+    "mistral-large": {
+      "aegis": {
+        "threshold": 0.3574,
+        "auroc": 0.9956,
+        "accuracy": 0.98,
+        "precision": 0.9737,
+        "recall": 0.9867,
+        "f1": 0.9801
+      },
+      "probe": {
+        "threshold": 0.8446,
+        "auroc": 0.9905,
+        "accuracy": 0.97,
+        "precision": 0.9669,
+        "recall": 0.9733,
+        "f1": 0.9701
+      }
+    },
+    "qwen-72b": {
+      "aegis": {
+        "threshold": 0.3718,
+        "auroc": 0.9694,
+        "accuracy": 0.9167,
+        "precision": 0.8834,
+        "recall": 0.96,
+        "f1": 0.9201
+      },
+      "probe": {
+        "threshold": 0.2019,
+        "auroc": 0.9708,
+        "accuracy": 0.91,
+        "precision": 0.8683,
+        "recall": 0.9667,
+        "f1": 0.9148
+      }
+    }
+  }
+}

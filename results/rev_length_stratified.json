@@ -1,0 +1,137 @@
+{
+  "prompt": "rewrite-lf",
+  "criterion": "AI word count within [0.8,1.2] of source",
+  "aggregation": "AEGIS = mean prob over seeds",
+  "models": {
+    "claude-sonnet": {
+      "n_total": 600,
+      "n_compliant_items": 598,
+      "n_compliant_clusters": 299,
+      "aegis_auroc": 0.9991,
+      "probe_auroc": 0.9987,
+      "delta_compliant": 0.0004,
+      "ci95": [
+        -0.0008,
+        0.0017
+      ],
+      "delta_full": 0.0004
+    },
+    "deepseek-r1": {
+      "n_total": 600,
+      "n_compliant_items": 102,
+      "n_compliant_clusters": 51,
+      "aegis_auroc": 0.9865,
+      "probe_auroc": 0.9692,
+      "delta_compliant": 0.0173,
+      "ci95": [
+        0.0,
+        0.0377
+      ],
+      "delta_full": 0.0028
+    },
+    "gemini-flash": {
+      "n_total": 600,
+      "n_compliant_items": 460,
+      "n_compliant_clusters": 230,
+      "aegis_auroc": 0.9919,
+      "probe_auroc": 0.9911,
+      "delta_compliant": 0.0008,
+      "ci95": [
+        -0.0019,
+        0.0038
+      ],
+      "delta_full": 0.0012
+    },
+    "gpt-4o-mini": {
+      "n_total": 600,
+      "n_compliant_items": 584,
+      "n_compliant_clusters": 292,
+      "aegis_auroc": 0.9878,
+      "probe_auroc": 0.9837,
+      "delta_compliant": 0.004,
+      "ci95": [
+        0.0002,
+        0.008
+      ],
+      "delta_full": 0.0038
+    },
+    "gpt-4o": {
+      "n_total": 600,
+      "n_compliant_items": 554,
+      "n_compliant_clusters": 277,
+      "aegis_auroc": 0.974,
+      "probe_auroc": 0.9705,
+      "delta_compliant": 0.0034,
+      "ci95": [
+        -0.004,
+        0.011
+      ],
+      "delta_full": 0.0039
+    },
+    "llama-3.1-8b": {
+      "n_total": 589,
+      "n_compliant_items": 474,
+      "n_compliant_clusters": 237,
+      "aegis_auroc": 0.9177,
+      "probe_auroc": 0.9155,
+      "delta_compliant": 0.0022,
+      "ci95": [
+        -0.011,
+        0.0157
+      ],
+      "delta_full": 0.0018
+    },
+    "llama-3.3-70b-instruct": {
+      "n_total": 600,
+      "n_compliant_items": 460,
+      "n_compliant_clusters": 230,
+      "aegis_auroc": 0.984,
+      "probe_auroc": 0.9755,
+      "delta_compliant": 0.0085,
+      "ci95": [
+        0.0024,
+        0.0153
+      ],
+      "delta_full": 0.0071
+    },
+    "llama-3.3-70b": {
+      "n_total": 600,
+      "n_compliant_items": 476,
+      "n_compliant_clusters": 238,
+      "aegis_auroc": 0.9837,
+      "probe_auroc": 0.979,
+      "delta_compliant": 0.0047,
+      "ci95": [
+        -0.0003,
+        0.0104
+      ],
+      "delta_full": 0.0045
+    },
+    "mistral-large": {
+      "n_total": 600,
+      "n_compliant_items": 462,
+      "n_compliant_clusters": 231,
+      "aegis_auroc": 0.9938,
+      "probe_auroc": 0.9871,
+      "delta_compliant": 0.0067,
+      "ci95": [
+        0.0016,
+        0.0132
+      ],
+      "delta_full": 0.0051
+    },
+    "qwen-72b": {
+      "n_total": 600,
+      "n_compliant_items": 398,
+      "n_compliant_clusters": 199,
+      "aegis_auroc": 0.9602,
+      "probe_auroc": 0.9591,
+      "delta_compliant": 0.001,
+      "ci95": [
+        -0.0081,
+        0.0105
+      ],
+      "delta_full": -0.0014
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "generator": "llama-3.1-8b",
+  "embedder": "glove-wiki-gigaword-100",
+  "gcn": [
+    {
+      "seed": 42,
+      "val_auroc": 0.8142,
+      "best_epoch": 27,
+      "test_auroc": 0.807
+    },
+    {
+      "seed": 123,
+      "val_auroc": 0.8037,
+      "best_epoch": 28,
+      "test_auroc": 0.7969
+    },
+    {
+      "seed": 2024,
+      "val_auroc": 0.8039,
+      "best_epoch": 30,
+      "test_auroc": 0.8025
+    }
+  ],
+  "gcn_ensemble_auroc": 0.8047,
+  "probe": {
+    "tuned_C": 0.1,
+    "val_auroc": 0.7655,
+    "test_auroc": 0.7666
+  },
+  "delta_ensemble_vs_probe": 0.0381
+}

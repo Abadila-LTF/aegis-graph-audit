@@ -1,0 +1,67 @@
+{
+  "model": "claude-sonnet",
+  "prompt": "rewrite-lf",
+  "note": "single-variable edge ablations; identical training protocol, splits, exclusions, cached node features",
+  "results": [
+    {
+      "variant": "intact",
+      "seed": 42,
+      "best_epoch": 18,
+      "val_auroc": 0.9994,
+      "test_auroc": 0.9989,
+      "test_fpr95": 0.0067,
+      "test_f1": 0.9767,
+      "test_accuracy": 0.9767
+    },
+    {
+      "variant": "intact",
+      "seed": 123,
+      "best_epoch": 10,
+      "val_auroc": 0.999,
+      "test_auroc": 0.9983,
+      "test_fpr95": 0.01,
+      "test_f1": 0.9093,
+      "test_accuracy": 0.91
+    },
+    {
+      "variant": "intact",
+      "seed": 2024,
+      "best_epoch": 11,
+      "val_auroc": 0.998,
+      "test_auroc": 0.9979,
+      "test_fpr95": 0.01,
+      "test_f1": 0.9833,
+      "test_accuracy": 0.9833
+    },
+    {
+      "variant": "no_edge",
+      "seed": 42,
+      "best_epoch": 22,
+      "val_auroc": 0.9996,
+      "test_auroc": 0.9991,
+      "test_fpr95": 0.0033,
+      "test_f1": 0.9867,
+      "test_accuracy": 0.9867
+    },
+    {
+      "variant": "no_edge",
+      "seed": 123,
+      "best_epoch": 19,
+      "val_auroc": 0.9996,
+      "test_auroc": 0.999,
+      "test_fpr95": 0.0067,
+      "test_f1": 0.99,
+      "test_accuracy": 0.99
+    },
+    {
+      "variant": "no_edge",
+      "seed": 2024,
+      "best_epoch": 11,
+      "val_auroc": 0.9992,
+      "test_auroc": 0.9988,
+      "test_fpr95": 0.0067,
+      "test_f1": 0.965,
+      "test_accuracy": 0.965
+    }
+  ]
+}
